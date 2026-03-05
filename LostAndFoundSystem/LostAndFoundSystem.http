@@ -1,0 +1,6 @@
+@LostAndFoundSystem_HostAddress = http://localhost:5067
+
+GET {{LostAndFoundSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

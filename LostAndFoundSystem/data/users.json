@@ -1,0 +1,8 @@
+[
+  {
+    "Id": 1,
+    "Username": "testuser",
+    "Password": "password123",
+    "FullName": "Test User"
+  }
+]
